@@ -1,5 +1,5 @@
 const age=21;
-const name="Pranav Kumar";
-function getName(name){
-    return name;
+const Name="Pranav Kumar";
+function getName(Name){
+    return Name;
 }
